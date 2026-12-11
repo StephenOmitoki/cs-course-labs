@@ -1,0 +1,5 @@
+.data
+     .byte 0xaa
+     .half 0xbb
+     .byte 0xcc
+     .word 0xdd
