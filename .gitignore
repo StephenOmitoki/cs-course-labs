@@ -1,0 +1,17 @@
+# Build output and editor files
+__pycache__/
+*.pyc
+*.o
+*.obj
+!CS3110-Computer-Graphics/resources/*.obj
+*.exe
+*.class
+build/
+dist/
+nbproject/private/
+.vs/
+Debug/
+Release/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

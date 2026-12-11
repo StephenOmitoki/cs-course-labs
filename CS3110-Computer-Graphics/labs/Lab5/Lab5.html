@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lab 5 - Character on a street</title>
+</head>
+<body onload="main()">
+  <canvas id="webgl" width="400" height="400">
+    Please use a browser that supports WebGL.
+  </canvas>
+
+  <p>Use the arrow keys to move the character.</p>
+  <form id="controls">
+    <label>Near <input type="range" name="near" min="1" max="18" value="1"></label>
+    <label>Far <input type="range" name="far" min="3" max="65" value="45"></label>
+    <label>FOV <input type="range" name="fov" min="20" max="80" value="40"></label>
+    <br>
+    <label>Eye X <input type="range" name="eyeX" min="-20" max="20" step="0.5" value="-2"></label>
+    <label>Eye Y <input type="range" name="eyeY" min="1" max="15" step="0.5" value="4"></label>
+    <label>Eye Z <input type="range" name="eyeZ" min="-20" max="20" step="0.5" value="10"></label>
+    <button type="button" id="resetView">Reset View</button>
+  </form>
+  <p id="cameraValues"></p>
+
+  <script src="../../lib/webgl-utils.js"></script>
+  <script src="../../lib/webgl-debug.js"></script>
+  <script src="../../lib/cuon-utils.js"></script>
+  <script src="../../lib/cuon-matrix.js"></script>
+  <script src="Lab5.js"></script>
+</body>
+</html>

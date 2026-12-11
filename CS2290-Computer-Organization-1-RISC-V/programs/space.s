@@ -1,0 +1,4 @@
+.data
+.space 20
+
+.byte 0xFF, 0xAA

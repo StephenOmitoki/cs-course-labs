@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>3D Mini Art Gallery</title>
+</head>
+
+<body onload="main()">
+
+    <h2>3D Mini Art Gallery</h2>
+
+    <canvas id="webgl" width="1000" height="500">
+        Please use a browser that supports WebGL.
+    </canvas>
+
+    <p>Left and right arrows: Move camera</p>
+    <p>R: Pause or resume pyramid rotation</p>
+    <p>P: Perspective projection</p>
+    <p>O: Orthographic projection</p>
+
+    <p>Projection: <span id="projectionMode">Perspective</span></p>
+
+    <form id="camera">
+
+        Eye X:
+        <input type="range" name="eyeX"
+               min="-4" max="4" step="0.25" value="0">
+
+        Eye Z:
+        <input type="range" name="eyeZ"
+               min="2" max="18" step="0.25" value="11">
+
+        <p>
+            Near:
+            <input type="range" name="near"
+                   min="1" max="20" value="1">
+
+            Far:
+            <input type="range" name="far"
+                   min="3" max="50" value="30">
+
+            FOV:
+            <input type="range" name="fov"
+                   min="25" max="100" value="43">
+        </p>
+
+        <button type="reset">Reset view</button>
+
+    </form>
+
+    <script src="../lib/webgl-utils.js"></script>
+    <script src="../lib/webgl-debug.js"></script>
+    <script src="../lib/cuon-utils.js"></script>
+    <script src="../lib/cuon-matrix.js"></script>
+    <script src="gallery.js"></script>
+
+</body>
+</html>
