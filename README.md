@@ -10,6 +10,7 @@ Lab work from my Computer Systems Technology diploma at Northwestern Polytechnic
 | [CS2290 · Computer Organization I](CS2290-Computer-Organization-1-RISC-V) | RISC-V assembly: branches, loops, the stack, procedures | RISC-V |
 | [x86 Assembly](x86-Assembly) | MASM with Irvine32, console games | x86 |
 | [CS2910 · File and Database Management](CS2910-File-Database-Management) | File I/O, SQL queries, schema design | C++, SQL, Python |
+| [BA1150 · Computers in Business](BA1150-Computers-in-Business) | Word, Excel formulas and charts, Access databases and queries, a Power BI report, PowerPoint | Office 365, Power BI |
 | [CS3110 · Computer Graphics](CS3110-Computer-Graphics) | WebGL shaders, transforms, texturing, lighting | JavaScript |
 | [CS3290 · Computer Organization II](CS3290-Computer-Organization-2) | Digital logic: multiplexers, latches, ALU, single-cycle CPU | Digital |
 | [CS3220 · Artificial Intelligence](CS3220-Artificial-Intelligence) | Intelligent agents, search, constraint satisfaction, games | Python |
