@@ -7,6 +7,7 @@ Lab work from my Computer Systems Technology diploma at Northwestern Polytechnic
 | [CS1010 · Introductory Programming](CS1010-Intro-Programming) | Variables, loops, functions, turtle graphics | Python |
 | [First-year Java](Java-First-Year) | Classes, file input, loops, a Simpletron simulator | Java |
 | [CS2010 · C and C++ Programming](CS2010-C-CPP-Programming) | Pointers, STL containers, templates, functional-style vectors | C, C++ |
+| [CS2000 · Data Communications and Networking](CS2000-Data-Communications-Networking) | HTTP, DNS, TCP, IP, NAT, DHCP, Ethernet and TLS through Wireshark packet captures | Wireshark |
 | [CS2290 · Computer Organization I](CS2290-Computer-Organization-1-RISC-V) | RISC-V assembly: branches, loops, the stack, procedures | RISC-V |
 | [x86 Assembly](x86-Assembly) | MASM with Irvine32, console games | x86 |
 | [CS2910 · File and Database Management](CS2910-File-Database-Management) | File I/O, SQL queries, schema design | C++, SQL, Python |
