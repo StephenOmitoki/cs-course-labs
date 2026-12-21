@@ -4,7 +4,8 @@
 labs/
   Assignment1/              C and C++ versions of three programs (File1, File2, Program1, Program3)
     other-versions/         Earlier Visual Studio and Ubuntu copies of the same programs
-  Lab2/                     Programs 1 to 3, including the coin counter
+  Lab2/                     Programs 1 to 3, including the coin counter; other-versions/ holds
+                            an earlier copy of all three
   Lab3/                     Pointer basics: addresses of variables, pointers to pointers, coins
   Lab5-Functional-Vectors/  map, filter, reduce and zip on nested vectors using templates
   Lab7-Text-Analysis/       Reads data.txt and reports letter, word and line counts, word and
@@ -33,7 +34,8 @@ practice/
   classes-structs/      Constructors, a point class, a pair class, inheritance with a private
                         base class, the this pointer, structs, and a box, letter and package
                         class hierarchy (box-letter-package/)
-  programs/             Bubble sort, craps (a dice game split across two files), temperature
+  programs/             Bubble sort, craps (a dice game split across two files, with a
+                        single-file CrapsTest.cpp in craps/other-versions/), temperature
                         conversion, a substitution cipher, an adjacency-matrix graph, string
                         handling, star patterns, loops
   game-of-life/         Conway's Game of Life: a plain vector version, an ncurses version

@@ -4,12 +4,13 @@ Lab work from my Computer Systems Technology diploma at Northwestern Polytechnic
 
 | Course | Topics | Languages |
 |---|---|---|
-| [CS1010 · Introductory Programming](CS1010-Intro-Programming) | Variables, loops, functions, turtle graphics | Python |
+| [CS1010 · Introductory Programming](CS1010-Intro-Programming) | Algorithm lab reports, variables, loops, functions, turtle graphics | Python |
 | [First-year Java](Java-First-Year) | Classes, file input, loops, a Simpletron simulator | Java |
 | [CS2010 · C and C++ Programming](CS2010-C-CPP-Programming) | Pointers, STL containers, templates, functional-style vectors | C, C++ |
 | [CS2000 · Data Communications and Networking](CS2000-Data-Communications-Networking) | HTTP, DNS, TCP, IP, NAT, DHCP, Ethernet and TLS through Wireshark packet captures | Wireshark |
 | [CS2290 · Computer Organization I](CS2290-Computer-Organization-1-RISC-V) | RISC-V assembly: branches, loops, the stack, procedures | RISC-V |
 | [x86 Assembly](x86-Assembly) | MASM with Irvine32, console games | x86 |
+| [CS2720 · Formal Logic](CS2720-Formal-Logic) | Sets, counting, relations, recursion, finite fields, loop invariants | Python, SageMath |
 | [CS2910 · File and Database Management](CS2910-File-Database-Management) | File I/O, SQL queries, schema design | C++, SQL, Python |
 | [BA1150 · Computers in Business](BA1150-Computers-in-Business) | Word, Excel formulas and charts, Access databases and queries, a Power BI report, PowerPoint | Office 365, Power BI |
 | [CS3110 · Computer Graphics](CS3110-Computer-Graphics) | WebGL shaders, transforms, texturing, lighting | JavaScript |
