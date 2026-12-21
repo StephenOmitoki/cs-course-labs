@@ -1,0 +1,6 @@
+Stephen Omitoki
+
+Overview:
+
+This program performs text analysis on a file named data.txt. It reads the content of the file, processes the text to collect various statistics, and displays the results. The program provides insights such as the number of letters, words, lines, word frequencies, letter frequencies, and even histograms to visualize the data.
+

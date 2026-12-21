@@ -15,7 +15,7 @@ Lab work from my Computer Systems Technology diploma at Northwestern Polytechnic
 | [CS3290 · Computer Organization II](CS3290-Computer-Organization-2) | Digital logic: multiplexers, latches, ALU, single-cycle CPU | Digital |
 | [CS3220 · Artificial Intelligence](CS3220-Artificial-Intelligence) | Intelligent agents, search, constraint satisfaction, games | Python |
 | [CS3610 · Software Engineering](CS3610-Software-Engineering) | Creational and structural design patterns | Python |
-| [CS3790 · Operating Systems](CS3790-Operating-Systems) | Processes, scheduling, deadlock avoidance, memory, named pipes | C++ |
+| [CS3790 · Operating Systems](CS3790-Operating-Systems) | Processes, threads, scheduling, deadlock avoidance, memory, named pipes, a Simpletron simulator | C++ |
 | [CS4060 · Image Processing](CS4060-Image-Processing) | Filtering, Fourier transforms, histograms | Python |
 
 ## Layout
@@ -25,10 +25,14 @@ Every course folder has a README with what's inside and how to run it. Inside a 
 - `labs/` holds graded lab work, one folder per lab where a lab has several files
 - `practice/` holds smaller programs and exercises written along the way
 - `other-versions/` holds a second copy of a file where I kept more than one version
+- `class-examples/` holds instructor sample code I ran in class, kept for reference and not my own work
 
 ## Related repositories
 
 - **Remote Job Execution server:** [rjeserver](https://github.com/StephenOmitoki/rjeserver)
 - **Image filtering project:** [Box-and-Guassian-Filter](https://github.com/StephenOmitoki/Box-and-Guassian-Filter)
 - **Simpletron simulator:** [SimpletronV2](https://github.com/StephenOmitoki/SimpletronV2)
+- **Help desk ticket tracker (C++):** [helpdesk-ticket-cli](https://github.com/StephenOmitoki/helpdesk-ticket-cli)
+- **Delivery earnings analyzer (C++):** [deliveryanalyzer](https://github.com/StephenOmitoki/deliveryanalyzer)
+- **Peace Country Express dispatch (C++):** [PeaceExpress](https://github.com/StephenOmitoki/PeaceExpress)
 - **Assembly:** [Number-Sorter-Program](https://github.com/StephenOmitoki/Number-Sorter-Program), [reverseString](https://github.com/StephenOmitoki/reverseString)

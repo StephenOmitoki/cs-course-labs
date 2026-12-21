@@ -9,7 +9,9 @@ labs/
   Lab3/       Texture mapping
   Lab5/       A 3D character on a street, plus the TexturedQuad sample
 project/      Gallery project with 12 textures
-examples/     Practice pages: HelloPoint, ColoredTriangle, RotatingTranslatedTriangle, Pyramid, SpecularCube
+examples/     Practice pages: HelloCanvas (clears the canvas to a colour), HelloPoint and HelloPoint2
+              (a point drawn with a constant and with an attribute variable), DrawRectangle (a 2D
+              canvas rectangle), ColoredTriangle, RotatingTranslatedTriangle, Pyramid, SpecularCube
 lib/          Textbook helper scripts (cuon-matrix.js, cuon-utils.js, webgl-utils.js, webgl-debug.js)
 resources/    Shared textures and 3D models
 ```
