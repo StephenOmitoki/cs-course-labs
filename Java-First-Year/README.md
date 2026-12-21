@@ -5,7 +5,8 @@ NetBeans projects; only the source files are included. Each project keeps its co
 ```
 labs/       Lab3 to Lab10_5 and LabAssignmentNumber2. Lab8 and Lab9 hold multi-part labs.
             other-versions/ inside a lab holds a second copy found in another project.
-practice/   Small programs: EquationTester, FunNums, Hello1–4, MultiplicationTable,
+practice/   Small programs: EquationTester, FunNums, Hello1–4, JavaApplication1, 3, 5 and 12
+            (early NetBeans exercises), MultiplicationTable,
             PaycheckData, SalesReceipt, Secondsallround1, SimpleArithmetic,
             SimpletronV2 (a Simpletron machine-language simulator; other-versions/ holds a
             version that loads the program from a file), SpeedTest
