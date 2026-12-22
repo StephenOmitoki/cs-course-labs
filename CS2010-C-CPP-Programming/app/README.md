@@ -21,6 +21,10 @@ sends input to each program and shows what it prints.
 - Adjacency Matrix: `practice/programs/adjacency-matrix.cpp`. Enter edges of a 3-vertex directed
   graph; shows the matrix and the graph.
 
+Only the open tab runs. A link can open one program directly with `?program=` and one of
+`knights-tour`, `dictionary`, `text-analysis`, `game-of-life`, `vectors`, `coins` or
+`adjacency-matrix`, for example `https://cpp-programs.streamlit.app/?program=game-of-life`.
+
 ## Run locally
 
 Needs Python 3 and g++.
