@@ -20,4 +20,6 @@ pip install -r Java-First-Year/app/requirements.txt
 streamlit run Java-First-Year/app/app.py
 ```
 
-On Streamlit Community Cloud, `packages.txt` installs the JDK.
+On Streamlit Community Cloud, `packages.txt` asks for the JDK. If `javac` is still not on the PATH, the app looks for a JDK in `/usr/lib/jvm`, and if there is none it downloads Eclipse Temurin 17 once with the `install-jdk` package.
+
+Only the open tab compiles and runs its program. A link can open one program directly with `?program=` and one of `simpletron`, `walk`, `bean`, `quiz`, `paystub` or `secret`, for example `https://java-first-year.streamlit.app/?program=paystub`.
