@@ -23,6 +23,10 @@ needed. The course files are read as they are and never changed.
   with menu choices you pick, and shows the output and the CSV files
   (`students.csv`, `courses.csv`, `grades.csv`) after the run.
 
+Only the open tab runs. A link can open one tab directly with `?tab=` and one of
+`queries`, `constraints`, `schema` or `records`, for example
+`https://sql-databases.streamlit.app/?tab=records` for the C++ program.
+
 ## SQL changes made in memory for SQLite
 
 company.sql (PostgreSQL):

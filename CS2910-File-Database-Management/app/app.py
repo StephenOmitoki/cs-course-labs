@@ -1069,20 +1069,34 @@ def main():
              "The databases are built in memory with SQLite each time a page loads, so "
              "nothing you run here changes anything.")
 
-    tab_lab7, tab_a5, tab_schema, tab_lab1 = st.tabs([
-        "Library queries (Lab 7)",
-        "Company constraints (Assignment 5)",
-        "Schema and SQL box",
-        "File records in C++ (Lab 1)",
-    ])
+    tab_labels = {
+        "queries": "Library queries (Lab 7)",
+        "constraints": "Company constraints (Assignment 5)",
+        "schema": "Schema and SQL box",
+        "records": "File records in C++ (Lab 1)",
+    }
+    # A link can open one tab directly, e.g. ?tab=records for the C++ program.
+    requested = st.query_params.get("tab", "")
+
+    # on_change="rerun" makes the tabs lazy: only the open tab's code runs.
+    tab_lab7, tab_a5, tab_schema, tab_lab1 = st.tabs(
+        list(tab_labels.values()),
+        default=tab_labels.get(requested),
+        key="cs2910_tab",
+        on_change="rerun",
+    )
     with tab_lab7:
-        show_lab7_tab()
+        if tab_lab7.open:
+            show_lab7_tab()
     with tab_a5:
-        show_assignment5_tab()
+        if tab_a5.open:
+            show_assignment5_tab()
     with tab_schema:
-        show_schema_tab()
+        if tab_schema.open:
+            show_schema_tab()
     with tab_lab1:
-        show_lab1_tab()
+        if tab_lab1.open:
+            show_lab1_tab()
 
 
 main()
