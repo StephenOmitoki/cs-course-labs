@@ -112,7 +112,11 @@ def find_java():
 
     try:
         import jdk  # the install-jdk package
-        arch = "aarch64" if platform.machine().lower() in ("aarch64", "arm64") else "x64"
+        from jdk.enums import Architecture
+        if platform.machine().lower() in ("aarch64", "arm64"):
+            arch = Architecture.AARCH64
+        else:
+            arch = Architecture.X64
         java_home = Path(jdk.install("17", arch=arch, path=str(home)))
     except Exception as error:  # no network, no space, unknown platform
         return {"error": f"Could not download a JDK: {error}"}
@@ -269,6 +273,7 @@ if "error" in java_tools:
     st.error("This server has no Java Development Kit, so the programs can't run here "
              "right now. The Java source of each program is shown below.")
     st.caption(java_tools["error"])
+    find_java.clear()  # try again on the next visit instead of keeping the failure
     for program_key in PROGRAMS:
         show_source(program_key)
     st.stop()
