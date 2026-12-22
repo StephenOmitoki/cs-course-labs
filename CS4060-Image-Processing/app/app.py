@@ -128,7 +128,7 @@ def page_compositing():
     col_a, col_b = st.columns(2)
     with col_a:
         fg_choice = st.radio("Foreground (needs transparency)",
-                             ["Astronaut with a soft round mask", "scikit-image logo (PNG with alpha)",
+                             ["Astronaut with a soft round mask", "Star badge made in code (PNG with alpha)",
                               "Upload a PNG with transparency"], key="fg_choice")
         radius = st.slider("Mask size (sample foreground)", 0.3, 1.0, 0.7, 0.05, key="mask_radius")
         feather = st.slider("Mask edge softness (sample foreground)", 0.0, 0.6, 0.2, 0.05,
@@ -144,8 +144,8 @@ def page_compositing():
 
     # Build the RGBA foreground (the lab reads panther.png with cv2.imread(path, -1))
     fg = None
-    if fg_choice.startswith("scikit"):
-        fg = get_sample_logo()
+    if fg_choice.startswith("Star"):
+        fg = get_sample_badge()
     elif fg_upload is not None:
         fg = get_upload(fg_upload.getvalue(), keep_alpha=True)
         if fg is None or fg.ndim != 3 or fg.shape[2] != 4:
@@ -183,9 +183,8 @@ def page_compositing():
 
 
 @st.cache_data(show_spinner=False)
-def get_sample_logo():
-    from skimage import data as sample_data
-    return hp.limit_size(sample_data.logo())
+def get_sample_badge():
+    return hp.limit_size(hp.make_badge_rgba())
 
 
 # =============================================================================
@@ -413,7 +412,7 @@ def page_histogram(img, img_name):
     squeeze = st.slider("Reduce the input's contrast first (0 = use the image as is)",
                         0, 80, 0, 5, key="squeeze",
                         help="Squeezes the gray levels into a narrower range so the effect "
-                             "of equalization is easier to see. The Moon sample is already "
+                             "of equalization is easier to see. The Low contrast sample is already "
                              "low contrast.")
     if squeeze > 0:
         scale = (100 - squeeze) / 100.0
@@ -583,7 +582,8 @@ def page_home(img, img_name):
         "- **Box vs Gaussian filtering** - noise removal with three padding modes (practice)"
     )
     st.image(hp.show_ready(img), caption="Current input image: " + img_name)
-    st.caption("Sample images come from scikit-image's built-in data set. "
+    st.caption("Sample images are public domain or CC0 photos from scikit-image's data set, "
+               "plus a low-contrast image and a star badge made in code. "
                "Uploaded images are processed in memory and not stored.")
 
 

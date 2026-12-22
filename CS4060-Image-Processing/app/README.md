@@ -2,7 +2,7 @@
 
 A Streamlit app that runs my CS4060 Image Processing lab scripts on a sample image or on an image you upload. Each page shows the input and the result side by side, has sliders for the main parameters, and includes the original source file at the bottom.
 
-Sample images come from scikit-image's built-in data set (`skimage.data`). Uploaded images are processed in memory and not stored.
+Sample images are public domain or CC0 photos from scikit-image's built-in data set (`skimage.data`), plus two images made in code. Uploaded images are processed in memory and not stored. See Image credits below.
 
 ## Pages
 
@@ -16,6 +16,20 @@ Sample images come from scikit-image's built-in data set (`skimage.data`). Uploa
 - **Box vs Gaussian filtering**: `practice/image_filtering_lab.py` (noise, box and Gaussian filters, zero/mirror/replicate padding)
 
 Where a lab file defines functions (`align_background`, `gamma_transform`, and everything in `image_filtering_lab.py`), the app loads and calls those functions from the lab file itself. The other scripts read hard-coded image files and open plot windows, so the app repeats their processing steps with the same operations and parameters.
+
+## Image credits
+
+| Image in the app | Source | Licence |
+|---|---|---|
+| Camera | `skimage.data.camera()`, photo by Lav Varshney | CC0 |
+| Astronaut | `skimage.data.astronaut()`, Eileen Collins, from NASA | Public domain |
+| Coffee | `skimage.data.coffee()`, photo by Rachel Michetti, courtesy of Pikolo Espresso Bar | CC0 |
+| Cat | `skimage.data.chelsea()`, photo by Stefan van der Walt | CC0 |
+| Rocket | `skimage.data.rocket()`, DSCOVR launch on Falcon 9, from SpaceX | Public domain |
+| Low contrast | Made in code from the Camera photo (`low_contrast_camera()` in `ip_helpers.py`) | CC0, as the Camera photo |
+| Star badge | Drawn in code with OpenCV (`make_badge_rgba()` in `ip_helpers.py`) | Original, made for this app |
+
+The licence notes come from the scikit-image documentation for `skimage.data`.
 
 ## Run locally
 

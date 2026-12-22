@@ -23,14 +23,26 @@ PRACTICE_DIR = COURSE_DIR / "practice"
 
 MAX_SIDE = 512  # larger images are scaled down to keep the app fast
 
-# Freely licensed sample images that ship with scikit-image
+
+def low_contrast_camera():
+    """
+    The Camera photo with its gray levels squeezed into the range 95 to 160,
+    so it looks flat and washed out. Used to show histogram equalization.
+    """
+    camera = sample_data.camera().astype(np.float64)
+    return (95 + camera * (65.0 / 255.0)).astype(np.uint8)
+
+
+# Sample images: public domain or CC0 photos that ship with scikit-image,
+# plus one low-contrast image made in code from the Camera photo.
+# Sources and licences are listed under "Image credits" in README.md.
 SAMPLE_IMAGES = {
     "Camera (grayscale)": sample_data.camera,
     "Astronaut (colour)": sample_data.astronaut,
     "Coffee (colour)": sample_data.coffee,
     "Cat (colour)": sample_data.chelsea,
     "Rocket (colour)": sample_data.rocket,
-    "Moon (low contrast)": sample_data.moon,
+    "Low contrast (made from Camera)": low_contrast_camera,
 }
 
 
@@ -191,3 +203,43 @@ def make_qr_scene(text, background_rgb, angle, qr_size=220):
     scene = cv2.warpAffine(scene, matrix, (scene.shape[1], scene.shape[0]),
                            borderMode=cv2.BORDER_REFLECT)
     return scene
+
+
+def make_badge_rgba(size=320):
+    """
+    Draw a sample foreground with transparency: a gold star on a teal disc
+    with "CS4060" across it. Everything outside the disc is transparent.
+    Drawn at 4x size and scaled down so the edges are smooth.
+    Returns an RGBA uint8 image.
+    """
+    scale = 4
+    big = size * scale
+    center = big // 2
+    rgb = np.zeros((big, big, 3), dtype=np.uint8)
+    alpha = np.zeros((big, big), dtype=np.uint8)
+
+    # Teal disc with a darker ring
+    radius = int(big * 0.47)
+    cv2.circle(alpha, (center, center), radius, 255, -1)
+    cv2.circle(rgb, (center, center), radius, (20, 110, 120), -1)
+    cv2.circle(rgb, (center, center), int(radius * 0.9), (35, 160, 170), -1)
+
+    # Gold five-point star
+    angles = np.arange(10) * np.pi / 5 - np.pi / 2
+    lengths = np.where(np.arange(10) % 2 == 0, radius * 0.78, radius * 0.33)
+    points = np.stack([center + lengths * np.cos(angles),
+                       center + lengths * np.sin(angles)], axis=1).astype(np.int32)
+    cv2.fillPoly(rgb, [points], (245, 190, 40))
+
+    # Course code across the middle
+    font = cv2.FONT_HERSHEY_DUPLEX
+    text = "CS4060"
+    font_scale = big / 200.0
+    thickness = max(2, big // 60)
+    (tw, th), _ = cv2.getTextSize(text, font, font_scale, thickness)
+    origin = (center - tw // 2, center + th // 2)
+    cv2.putText(rgb, text, origin, font, font_scale, (30, 30, 40), thickness * 3, cv2.LINE_AA)
+    cv2.putText(rgb, text, origin, font, font_scale, (255, 255, 255), thickness, cv2.LINE_AA)
+
+    rgba = np.dstack([rgb, alpha])
+    return cv2.resize(rgba, (size, size), interpolation=cv2.INTER_AREA)
