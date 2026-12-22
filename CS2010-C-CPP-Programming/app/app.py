@@ -235,11 +235,32 @@ def graph_svg(matrix):
 # PAGE
 # ---------------------------------------------------------------------------
 
+@st.cache_resource
+def compiler_version():
+    """First line of `g++ --version`, or None when g++ is missing."""
+    try:
+        result = subprocess.run(["g++", "--version"], capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    lines = result.stdout.splitlines()
+    return lines[0] if result.returncode == 0 and lines else None
+
+
+def show_compiler():
+    """Say which compiler builds the programs, or that none was found."""
+    version = compiler_version()
+    if version:
+        st.caption("Compiler on this server: " + version)
+    else:
+        st.warning("g++ was not found on this server, so the programs can't be compiled right now.")
+
+
 st.set_page_config(page_title="C and C++ Programs", layout="wide")
 st.title("CS2010 C and C++ Programming")
 st.write("Programs I wrote for my C and C++ course at Northwestern Polytechnic. "
          "Each tab compiles my C++ source with g++ on the server, runs it with "
          "the input you give, and shows exactly what the program prints.")
+show_compiler()
 
 # Results are kept in session state so they stay on screen when a
 # slider or other widget on the page is changed

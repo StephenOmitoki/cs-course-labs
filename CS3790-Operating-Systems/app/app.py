@@ -181,6 +181,26 @@ def show_source(relative_paths):
 # ------------------------------------------------------------------
 # Page header
 # ------------------------------------------------------------------
+@st.cache_resource
+def compiler_version():
+    """First line of `g++ --version`, or None when g++ is missing."""
+    try:
+        result = subprocess.run(["g++", "--version"], capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    lines = result.stdout.splitlines()
+    return lines[0] if result.returncode == 0 and lines else None
+
+
+def show_compiler():
+    """Say which compiler builds the programs, or that none was found."""
+    version = compiler_version()
+    if version:
+        st.caption("Compiler on this server: " + version)
+    else:
+        st.warning("g++ was not found on this server, so the programs can't be compiled right now.")
+
+
 st.set_page_config(page_title="CS3790 Operating Systems labs", layout="wide")
 
 st.title("CS3790 Operating Systems labs")
@@ -189,6 +209,7 @@ st.write(
     "original source file with g++ on this server and runs it with the "
     "input you choose. The source files are not modified."
 )
+show_compiler()
 
 tab_rr, tab_bank, tab_mem, tab_sml, tab_fork, tab_read = st.tabs(
     [
