@@ -6,7 +6,7 @@
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 public class NewClass {
     

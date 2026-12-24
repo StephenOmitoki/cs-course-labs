@@ -10,7 +10,7 @@ import java.io.File;
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 public class Lab5_1 {
 

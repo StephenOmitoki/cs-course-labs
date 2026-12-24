@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 public class Lab10_3 {
 

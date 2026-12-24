@@ -6,7 +6,7 @@
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 
 /*
@@ -16,7 +16,7 @@
  */
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 import java.util.Scanner;
 

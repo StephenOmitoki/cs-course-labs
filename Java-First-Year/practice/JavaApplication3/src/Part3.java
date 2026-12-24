@@ -6,7 +6,7 @@
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 /*
  * To change this license header, choose License Headers in Project Properties.
@@ -15,7 +15,7 @@
  */
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 import java.util.Scanner;
 

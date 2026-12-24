@@ -2,7 +2,7 @@ package lab9_5;
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 /*
  * To change this license header, choose License Headers in Project Properties.
@@ -13,7 +13,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author 5080161
+ * @author Stephen Omitoki
  */
 public class Lab9_5 {
 
